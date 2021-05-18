@@ -4,11 +4,11 @@
 
 ## Introduction to Watchr
 
-1. [**What is Watchr?**](intro.html#what-is-watchr)
-2. [**Some example use cases for Watchr**](intro.html#use-cases)
-3. [**What are Watchr's features?**](intro.html#features) 
-4. [**What is Watchr compatible with?**](intro.html#compatibility) 
-5. [**How can I build Watchr?**](intro.html#build-steps)
+1. [**What is Watchr?**](Intro#what-is-watchr)
+2. [**Some example use cases for Watchr**](Intro#use-cases)
+3. [**What are Watchr's features?**](Intro#features) 
+4. [**What is Watchr compatible with?**](Intro#compatibility) 
+5. [**How can I build Watchr?**](Intro#build-steps)
 
 ## Configuration Documentation
 
