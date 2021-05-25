@@ -14,47 +14,47 @@
 
 Watchr uses a single JSON configuration file to drive all of its operations.  This configuration file is responsible for everything from parsing your data files to generating graphs.
 
-1. [**plots**](configuration/documentation/plots.html)
-    1. [**files**](configuration/documentation/files.html)
-    2. [**categories**](configuration/documentation/categories.html)
-    3. [**plot**](configuration/documentation/plot.html)
-		1. [**dataLines**](configuration/documentation/dataLines.html)
-			1. [**x/y extractors**](configuration/documentation/extractor.html)
-				1. [**strategy**](configuration/documentation/strategy.html)
-			2. [**derivativeLines**](configuration/documentation/derivativeLines.html)
-			3. [**metadata**](configuration/documentation/metadata.html)
-				1. [**extractor**](configuration/documentation/extractor.html)
-					1. [**strategy**](configuration/documentation/strategy.html) 
-		2. [**rules**](configuration/documentation/rules.html)
-		3. [**autoname**](configuration/documentation/autoname.html)
-		4. [**filter**](configuration/documentation/filter.html)
-		5. [**fileFilter**](configuration/documentation/fileFilter.html)		
-2. [**graphDisplay**](configuration/documentation/graphDisplay.html)
+1. [**plots**](https://github.com/sandialabs/watchr-core/wiki/Configuration---plots)
+    1. [**files**](https://github.com/sandialabs/watchr-core/wiki/Configuration---files)
+    2. [**categories**](https://github.com/sandialabs/watchr-core/wiki/Configuration---categories)
+    3. [**plot**](https://github.com/sandialabs/watchr-core/wiki/Configuration---plot)
+        1. [**dataLines**](https://github.com/sandialabs/watchr-core/wiki/Configuration---dataLines)
+            1. [**x/y extractors**](https://github.com/sandialabs/watchr-core/wiki/Configuration---extractor)
+                1. [**strategy**](https://github.com/sandialabs/watchr-core/wiki/Configuration---strategy)
+            2. [**derivativeLines**](https://github.com/sandialabs/watchr-core/wiki/Configuration---derivativeLines)
+            3. [**metadata**](https://github.com/sandialabs/watchr-core/wiki/Configuration---metadata)
+                1. [**extractor**](https://github.com/sandialabs/watchr-core/wiki/Configuration---extractor)
+                    1. [**strategy**](https://github.com/sandialabs/watchr-core/wiki/Configuration---strategy) 
+        2. [**rules**](https://github.com/sandialabs/watchr-core/wiki/Configuration---rules)
+        3. [**autoname**](https://github.com/sandialabs/watchr-core/wiki/Configuration---autoname)
+        4. [**filter**](https://github.com/sandialabs/watchr-core/wiki/Configuration---filter)
+        5. [**fileFilter**](https://github.com/sandialabs/watchr-core/wiki/Configuration---fileFilter)        
+2. [**graphDisplay**](https://github.com/sandialabs/watchr-core/wiki/Configuration---graphDisplay)
 
 ## Configuration Examples
 
 ### Getting Started
 
-1. **Hello World Example** : [**XML**](configuration/examples/xml/HelloWorldExample.html) | [**JSON**](configuration/examples/json/HelloWorldExample.html)
-2. **Multiple Points on a Data Line** : [**XML**](configuration/examples/xml/ThreePointsOnOneLine.html)
+1. **Hello World Example** : [**JSON**](https://github.com/sandialabs/watchr-core/wiki/Example:--Hello-World)
+2. **Scatter Plot Example** : [**XML**](https://github.com/sandialabs/watchr-core/wiki/Example:--Scatter-Plot)
 
 ### Topics
 
-1. **Categories Example** : [**XML**](configuration/examples/xml/Categories.html)
-2. **Child Graph Example** : [**XML**](configuration/examples/xml/ChildGraphExample.html)
-3. **Derivative Line Example** : [**JSON**](configuration/examples/json/DerivativeLineExample.html)
-4. **File Filter Example** : [**JSON**](configuration/examples/json/FileFilterExample.html)
-5. **Legend Example** : [**JSON**](configuration/examples/json/LegendExample.html)
-6. **Metadata Example**: [**XML**](configuration/examples/xml/MetadataExample.html)
-7. **Point Filter Example**: [**JSON**](configuration/examples/json/PointFilterExample.html)
-8. **Rule Example** : [**JSON**](configuration/examples/json/RuleExample.html)
-9. **Template Example** : [**XML**](configuration/examples/xml/TemplateExample.html)
+1. **Categories Example** : [**XML**](https://github.com/sandialabs/watchr-core/wiki/Example:--Categories)
+2. **Child Graph Example** : [**XML**](https://github.com/sandialabs/watchr-core/wiki/Example:--Child-Graph-Example)
+3. **Derivative Line Example** : [**JSON**](https://github.com/sandialabs/watchr-core/wiki/Example:--Derivate-Line-Example)
+4. **File Filter Example** : [**JSON**](https://github.com/sandialabs/watchr-core/wiki/Example:--File-Filter-Example)
+5. **Legend Example** : [**JSON**](https://github.com/sandialabs/watchr-core/wiki/Example:--Legend-Example)
+6. **Metadata Example**: [**XML**](https://github.com/sandialabs/watchr-core/wiki/Example:--Metadata-Example)
+7. **Point Filter Example**: [**JSON**](https://github.com/sandialabs/watchr-core/wiki/Example:--Point-Filter-Example)
+8. **Rule Example** : [**JSON**](https://github.com/sandialabs/watchr-core/wiki/Example:--Rule-Example)
+9. **Template Example** : [**XML**](https://github.com/sandialabs/watchr-core/wiki/Example:--Template-Example)
 
 ## Other
 
-- [**Rule Expression Glossary**](configuration/documentation/ruleExpressionGlossary.html)
-- [**Special JSON Array Syntax**](configuration/documentation/jsonArrays.html)
-- [**Templates**](configuration/documentation/templates.html)
+- [**Rule Expression Glossary**](https://github.com/sandialabs/watchr-core/wiki/Configuration---Rule-Expression-Glossary)
+- [**Special JSON Array Syntax**](https://github.com/sandialabs/watchr-core/wiki/Configuration---jsonArrays)
+- [**Templates**](https://github.com/sandialabs/watchr-core/wiki/Configuration---templates)
 
 ## Source Code
 
