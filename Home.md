@@ -4,11 +4,11 @@
 
 ## Introduction to Watchr
 
-1. [**What is Watchr?**](Intro#what-is-watchr)
-2. [**Some example use cases for Watchr**](Intro#use-cases)
-3. [**What are Watchr's features?**](Intro#features) 
-4. [**What is Watchr compatible with?**](Intro#compatibility) 
-5. [**How can I build Watchr?**](Intro#build-steps)
+1. [**What is Watchr?**](https://github.com/sandialabs/watchr-core/wiki/Intro#what-is-watchr)
+2. [**Some example use cases for Watchr**](https://github.com/sandialabs/watchr-core/wiki/Intro#use-cases)
+3. [**What are Watchr's features?**](https://github.com/sandialabs/watchr-core/wiki/Intro#features) 
+4. [**What is Watchr compatible with?**](https://github.com/sandialabs/watchr-core/wiki/Intro#compatibility) 
+5. [**How can I build Watchr?**](https://github.com/sandialabs/watchr-core/wiki/Intro#build-steps)
 
 ## Configuration Documentation
 
